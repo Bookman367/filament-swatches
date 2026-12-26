@@ -1,0 +1,31 @@
+{
+  "library": "Filament Swatch Library",
+  "updatedAt": "2026-12-26",
+  "swatches": [
+    {
+      "id": "1",
+      "brand": "Hobby Lobby",
+      "material": "PLA",
+      "color": "Marble",
+      "finish": "",
+      "swatchHex": "#d7d3cb",
+      "diameterMm": 1.75,
+      "diameterToleranceMm": 0.02,
+      "weight": "1 kg (2.2 lb)",
+      "manufacturerNozzleTemp": "200–220°C (392–428°F)",
+      "manufacturerBedTemp": "",
+      "vendor": "Hobby Lobby",
+      "reorderUrl": "",
+      "p1sSettings": {
+        "nozzleTemp": "",
+        "bedTemp": "45°C",
+        "plate": "Cool Plate SuperTack",
+        "amsSlot": "4",
+        "profile": "",
+        "notes": "Cool Plate SuperTack 45°C; AMS Slot 4 (loaded Dec 26, 2026)"
+      },
+      "notes": "Purchased at Hobby Lobby. No separate brand name is printed on the spool label. Manufacturer bed temperature is not printed on the label.",
+      "updatedAt": "2026-12-26"
+    }
+  ]
+}

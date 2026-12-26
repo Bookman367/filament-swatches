@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "headers": [
+    {
+      "source": "/swatches.json",
+      "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+    }
+  ]
+}
